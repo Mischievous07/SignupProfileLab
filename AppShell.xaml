@@ -1,0 +1,11 @@
+<Shell
+    x:Class="SignupProfileLab.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:SignupProfileLab.Views">
+
+    <ShellContent
+        Title="Signup"
+        ContentTemplate="{DataTemplate views:SignupPage}"
+        Route="signup" />
+</Shell>
